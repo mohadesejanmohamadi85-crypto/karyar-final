@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author"   content="محدثه جانمحمدی">
     <title>پروژه نهایی کاریار</title>
     <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vazir-font@30.1.0/dist/font-face.min.css">
-    <link href="https://fonts.cdnfonts.com/css/iranian-sans" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <div class="container">
@@ -19,7 +19,48 @@
         <!--header-->
         <header class="site-header">
             <div class="header-wrapper">
-                <!--logo-->
+                <!--hamburger-menu-for-mobile-->
+                <div class="header-mobile">
+                <div class="logo-hamburger-mobile"> 
+                    <label for="hamburger-toggle" class="hamburger" >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    </label>
+                    <div class="logo-mobile">
+                    <a href="#">
+                    <img class="mobile-logo" src="./images/fitland-m.png" alt="لوگوی فروشگاه فیت لند برای نسخه موبایل"> 
+                    </a>
+                    </div> 
+                </div>
+                <div class="header-search-mobile">
+                    <span class="search-icon-mobile"><img src="./images/search-picture.png" alt="ایکون ذره بین برای جستجو محصولات"></span>  
+                    <input type="search" class="search-input-mobile" id="search-mobile" name="search-mobile" placeholder="جستجو" >
+                </div>
+                </div>
+                <input type="checkbox" id="hamburger-toggle" name="hamburger-toggle" class="hamburger-toggle">
+                <nav class="nav">
+                   <ul class="nav-list1">
+                   <li class="nav-item1"><a href="#">مردانه</a></li>
+                   <li class="nav-item1"><a href="#">زنانه</a></li>
+                   <li class="nav-item1"><a href="#">بچگانه</a></li>
+                   <li class="nav-item1"><a href="#">لوازم ورزشی</a></li>
+                   <li class="nav-item1"><a href="#">شیکر و جاگ</a></li>
+                   <li class="nav-item1">
+                   <img src="./images/icon.png" alt="ایکون ستاره برای بخش جدیدترین محصولات">
+                   <a href="#">جدید ترین محصولات</a>
+                   </li>
+                   <li class="nav-item1">
+                   <img  src="./images/icon2.png" alt="ایکون نارنجی شش ضلعی برای تخفیفات ویژه">
+                   <a href="#">تخفیفات ویژه</a>
+                   </li>
+                   <li class="nav-item1">
+                   <img src="./images/icon3.png" alt="نشان مشخص کننده پرفروش ترین محصولات">
+                   <a href="#">پرفروش ترین ها</a>
+                   </li>
+                   </ul>
+                </nav>
+                <!--  logo-->
                 <div class="logo">
                     <a href="#">
                        <img class="logo-main" src="./images/fitland-logo.svg" alt="لوگوی فروشگاه فیت لند">
@@ -30,21 +71,20 @@
                 </div>
                <!--header-search-->
                 <div class="header-search">
-                    <span class="search-icon"><img src="./images/search-picture.png" alt="ایکون جستجو"></span>  
+                    <span class="search-icon"><img src="./images/search-picture.png" alt="ایکون ذره بین برای جستجوی محصولات"></span>  
                     <input type="search" class="search-input" id="search" name="search" placeholder="جستجو" >
-                    <label for="search"></label>
                 </div>
                 <!--icons-wrapper-->
                 <div class="icons-wrapper">
                     <button class="icon-button" type="submit">
                     <span class=auto-span>ثبت‌نام | ورود</span>
-                    <img src="./images/person-img.png" alt="ایکون حساب کاربری">
+                    <img src="./images/person-img.png" alt="ایکون پروفایل برای ورود یا ثبت نام">
                     </button>
-                   <div class="icons-group">
-                    <img  src="./images/basket-picture" alt="سبد خرید فروشگاه">
-                    <img class="big-circle"   src="./images/big-circle-picture" alt="نشان تعداد کالاهای سبد خرید">
-                    <img class="small-circle" src="./images/small-circle-picture" alt="نشان تعداد کالاهای سبد خرید">
-                   </div>
+                    <div class="icons-group">
+                    <img  src="./images/basket-picture.png" alt="سبد خرید فروشگاه برای افزودن محصولات ورزشی">
+                    <img class="big-circle" src="./images/big-circle-picture.png" alt="شمارنده تعداد کالاهای سبد خرید">
+                    <img class="small-circle" src="./images/small-circle-picture.png" alt="شمارنده تعداد کالاهای سبد خرید">
+                    </div>
                 </div>
             </div>
             <!--main-nav-->
@@ -58,24 +98,24 @@
                          <li><a class="menu-item" href="#">شیکر و جاگ</a></li>
                     </ul>
                     <ul class="nav-item">
-                         <li>
+                        <li>
                           <a class="menu-item" href="#">
-                            <img src="./images/icon.png" alt="ایکون جدیدترین محصولات">
+                            <img src="./images/icon.png" alt="ایکون ستاره برای بخش جدیدترین محصولات">
                             <span>جدید ترین محصولات</span>
                           </a>
                         </li>
                         <li>
                           <a class="menu-item" href="#">
-                            <img  src="./images/icon2.png" alt=" ایکون تخفیفات ویژه">
+                            <img  src="./images/icon2.png" alt=" برچسب تخفیف برای محصولات ویژه">
                             <span>تخفیفات ویژه</span>
                           </a>
-                       </li>
-                       <li>
-                         <a class="menu-item"href="#">
-                            <img src="./images/icon3.png" alt="ایکون پرفروش ترین محصولات">
+                        </li>
+                        <li>
+                          <a class="menu-item"href="#">
+                            <img src="./images/icon3.png" alt="نشان مشخص کننده پرفروش ترین محصولات">
                             <span>پرفروش ترین ها</span>
-                         </a>
-                      </li>
+                          </a>
+                        </li>
                     </ul>
                 </div>
             </nav>
@@ -83,17 +123,21 @@
         <!--main-->
         <main>
             <!--features-section-->
-            <section class="features-section">
+            <section class="features-section ">
                 <div class="features-item"> 
-                    <div>
-                        <h4 class="promo-text">راحت و مطمئن خرید کنید!</h4>
-                        <h1 class="ad-text">همراه تو در مسیر سلامتی</h3>
-                        <h1 class="highlight-text">سهم بزرگ خودتان را امروز بگیرید! </h1>
-                        <h3 class="gray-color">بزرگترین حراج فصل فیت لند همین حالا شرع کن و محصولات با یه </h3>
-                        <h3 class="gray-color mt-sm">تخفیف شگفت انگیز بخر !</h3>
+                    <div class="space-from-r-m">
+                        <h2 class="promo-text">راحت و مطمئن خرید کنید!</h2>
+                        <h1 class="ad-text">همراه تو در مسیر سلامتی</h1>
+                        <h2 class="highlight-text">سهم بزرگ خودتان را امروز بگیرید! </h2>
+                        <p class="gray-color">بزرگترین حراج فصل فیت لند همین حالا شروع کن و محصولات با یه</p>
+                        <p class="gray-color mt-sm">تخفیف شگفت انگیز بخر!</p>
+                        <!--for mobile-->
+                        <p class="gray-color-m">بزرگترین حراج فصل فیت لند همین حالا شروع کن و محصولات</p>
+                        <p class="mt-sm-m">با یه تخفیف شگفت انگیز بخر!</p>
+                        <!--for-mobile-->
                     </div>
                     <button class="btn-view" type="submit">
-                        <img src="./images/ایکون مشاهده محصولات.png" alt="مشاهده محصولات">
+                        <img src="./images/ایکون مشاهده محصولات.png" alt="ایکون دایره با فلش برای مشاهده محصولات">
                         <span>مشاهده محصولات</span>
                     </button>
                 </div>
@@ -102,7 +146,7 @@
                 </div>
                 <div class="features-item2">
                     <div class="icon-text">
-                        <img src="./images/icon4.png" alt="ایکون تنوع محصولات">
+                        <img src="./images/icon4.png" alt="ایکون نشان دهنده تنوع بالای محصولات ورزشی">
                         <div>
                         <span class="blue-color">
                             ۳۰۰+
@@ -113,14 +157,14 @@
                         </div>
                     </div>
                     <div class="icon-text icon-text2">
-                        <img src="./images/icon5.png" alt="ایکون رضایت مشتری">
+                        <img src="./images/icon5.png" alt="ایکون نشان دهنده رضایت 95 درصدی مشتریان">
                         <div>
-                            <span class="blue-color">۹۵ %</span>
+                            <span class="blue-color">% ۹۵</span>
                             <h3 class="text-color">رضایت مشتری</h3>
                         </div>
                     </div>
                     <div class="icon-text">
-                        <img src="./images/icon6.png" alt="ایکون زمان ارسال سفارش">
+                        <img src="./images/icon6.png" alt="ایکون زمان ارسال  سریع 4 روزه">
                         <div>
                             <span class="blue-color"> ۴ روز</span>
                             <h3 class="text-color"> از خرید تا دریافت</h3>
@@ -134,30 +178,44 @@
             </section>
             <!--highlight-section-->
             <section class="highlight-section">
-                 <div class="product-img">
-                   <a href="#" class="link-item"> 
-                    <img class="img-size" src="./images/عکس لباس.jpg" alt="عکس لباس تخفیف خورده برند بوما">
-                    <span class="promo-discount">جدید ترین تخفیفات فصل برند پوما</span>
+                <div class="product-img promo-card">
+                    <a href="#" class="link-item"> 
+                    <img class="img-size" src="./images/عکس لباس.jpg" alt="پیراهن زنانه برند پوما با 50 درصد تخفیف رنگ سفید">
+                    <h3 class="promo-discount">جدید ترین تخفیفات فصل برند پوما</h3>
                     <br>
                     <span class="pos-absolute"><span class="orange-word"> ۵۰ ٪</span> تخفیف روی تمام محصولات </span>
-                   </a>
+                    </a>
                 </div>
-                <div class="product-img">
+                <!--for-mobile-->
+                <div class="cta-text">
+                    <div class="space-from-t">
+                        <p class="card-text">فقط با یک کلیک وارد دنیای</p>
+                        <p class="card-text">محصولات جدید شوید</p>
+                    </div>
+                    <div class="botton-on-card-m">
+                        <button class="botton-on-card">
+                        <img src="./images/ایکون موبایل داخل دکمه.png" alt="ایکون دایره که داخلش فلش به سمت چب برای مشاهده همه محصولات">
+                        <span>جدید ترین محصولات</span>
+                        </button>
+                    </div>
+                </div>
+                <!--for-mobile-->
+                <div class="product-img ">
                     <a href="#" class="link-item"> 
-                    <img class="img-size" src="./images/عکس لباس 1.jpg" alt="تصویر لباس تخفیف خورده برند نایک">
-                    <span class="promo-discount">جدید ترین تخفیفات فصل برند نایک</span>
+                    <img class="img-size" src="./images/عکس لباس 1.jpg" alt="لباس زنانه برند نایک رنگ سبز لجنی با 50 درصد تخفیف">
+                    <h3 class="promo-discount">جدید ترین تخفیفات فصل برند نایک</h3>
                     <br>
                     <span class="pos-absolute" ><span class="orange-word">۵۰ ٪ </span> تخفیف روی تمام محصولات </span>
-                   </a>
+                    </a>
                 </div>
                 <div class="highlight-item">
                     <div>
                         <p class="lastest-products">جدید ترین محصولات</p>
                         <p class="free-delivery">جدید ترین محصولات با ارسال رایگان تهیه </p>
-                        <p class="free-delivery">کنید و در سریع ترین زمان درب منزل تحویلد <p>  
+                        <p class="free-delivery">کنید و در سریع ترین زمان درب منزل تحویل<p>  
                         <p class="free-delivery">بگیرید</p>
                         <button class="botton">
-                        <img src="./images/ایکون مشاهده محصولات.png" alt="ایکون مشاهده محصولات">
+                        <img src="./images/ایکون مشاهده محصولات.png" alt="ایکون دایره ای  برای مشاهده همه محصولات">
                         <span>مشاهده همه محصولات</span>
                         </button>
                     </div>
@@ -167,51 +225,79 @@
            <section class="banner-section">
                 <div class="banner-card">
                     <div class="banner-content"> 
-                         <div class="text-on-banner">
-                        <p class="fitness-text">برای حال خوب</p>
+                        <div class="text-on-banner">
+                        <h2 class="fitness-text">برای حال خوب</h2>
                         <p class="fitness-text1"> لوازم ایروبیک و تناسب اندام بگیر</p>
                         </div>
                         <button class="botton-on-banner">
-                        <img src="./images/ایکون مشاهده محصولات.png" alt="ایکون مشاهده محصولات">
-                        <span>مشاهده همه محصولات</span>
-                       </button>
+                        <img src="./images/ایکون مشاهده محصولات.png" alt="ایکون دایره ای برای مشاهده همه محصولات">
+                        <span class="text-botton">مشاهده همه محصولات</span>
+                        </button>
                     </div>
-                    </div>
-                  </section>
+                </div>
+            </section>
                   <!--img-text-section-->
             <section class="img-text-section">
                 <div class="img-box">
                     <p class="special-offer">تخفیفات ویژه</p>
                     <a href="#" class="botton-on-box">
-                        <img src="./images/ایکون کنار مشاهده محصولات.png" alt="ایکون مشاهده محصولات">
-                        <span >مشاهده همه</span>
+                    <img src="./images/ایکون کنار مشاهده محصولات.png" alt="ایکون دایره ای برای مشاهده همه محصولات">
+                    <span>مشاهده همه</span>
                     </a>
                     <div class="gallery">
                         <a class="img-inner"href="#"><img src="./images/pointingright-img.png" alt="ایکون نمایش محصولات بعدی"></a>
                         <div class="promo-box">
-                            <img class="promo-box-img"src="./images/عکس لباس 2.jpg" alt="سویشرت نایک مدل AO-14">
-                            <div class="space-from-r">
-                            <p>سویشرت نایک مدل AO-14</p>
-                            <p>۳۰۰,۰۰۰ تومان</p>
-                            <p>از سایز L تا XXL</p>
-                            <img src="./images/ایکون سه تا دایره کنار هم.png" alt="گزینه های رنگ محصول">
+                            <img class="promo-box-img promo-box-img3" src="./images/عکس سویشرت.png" alt="سویشرت گرم ورزشی نایک  مدل AO-14 رنگخاکستری">
+                            <!--for-mobile-->
+                            <img class="promo-box-ask" src="./images/عکس لباس یک موبایل..png" alt="سویشرت گرم ورزشی نایک مدل AO-14 رنگ خاکستری">
+                            <!--for-mobile-->
+                            <div class="space-from-r space-from-r-d">
+                            <!--for-mobile-->
+                            <div>
+                            <p class="dress-model1">سویشرت نایک مدل</p>
+                            <p class="dress-model1">َAO-14</p>
+                            </div>
+                            <!--for-mobile-->
+                            <h3 class="dress-model">سویشرت نایک مدل AO-14</h3>
+                            <!--for-mobile-->
+                            <p class="dress-price1">۲۰۰۰۰۰ تومان</p>
+                             <!--for-mobile-->
+                            <p class="dress-price">۳۰۰,۰۰۰ تومان</p>
+                            <!--for-mobile-->
+                            <p class="dress-size1">از سایز ۳۶ تا ۴۳</p>
+                             <!--for-mobile-->
+                            <p class="dress-size">از سایز L تا XXL</p>
+                            <img src="./images/ایکون سه تا دایره کنار هم.png" alt="دایره های رنگی برای انتخاب رنگ محصول">
                             </div>
                         </div>
                         <div class="promo-box">
-                            <img class="promo-box-img" src="./images/عکس لباس 3.png" alt="ست نایک مدل S-2000">
-                            <div class="space-from-r">
-                            <p>ست نایک مدل S-2000</p>
-                            <p>۲۰۰۰۰۰ تومان</p>
-                            <p>از سایز L تا XXL</p>
-                            <img src="./images/ایکون سه تا دایره کنار هم.png" alt="گزینه های رنگ محصول">
+                            <img class="promo-box-img promo-box-img3" src="./images/عکس ست مدل نایک.png" alt="شامل ست ورزشی نایک زنانه مدل S-2000رنگ سفید">
+                            <!--for-mobile-->
+                            <img class="promo-box-ask" src="./images/عکس لباس دو موبایل.png" alt="شامل ست سفید ورزشی زنانه نایک مدل S-2000 رنگ سفید">
+                            <!--for-mobile-->
+                            <div class="space-from-r space-from-r-d">
+                            <!--for-mobile-->
+                            <div>
+                            <p class="dress-model1">ست نایک مدل</p>
+                            <p class="dress-model1">ُُS-2000</p>
+                            </div>
+                            <!--for-mobile-->
+                            <h3 class="dress-model">ست نایک مدل S-2000</h3>
+                            <p class="dress-price-d">۲۰۰۰۰۰ تومان</p>
+                            <!--for-mobile-->
+                            <p class="dress-price1">۲۰۰۰۰۰ تومان</p>
+                            <p class="dress-size1">از سایز ۳۶ تا ۴۳</p>
+                            <!--for-mobile-->
+                            <p class="dress-size">از سایز L تا XXL</p>
+                            <img src="./images/ایکون سه تا دایره کنار هم.png" alt="دایره های رنگی برای انتخاب رنگ محصول">
                             </div>
                         </div>
-                        <div class="promo-box">
-                            <img class="promo-box-img"   src="./images/عکس کفش.png" alt="کفش نایک مدل S-2000">
-                            <div class="space-from-r">
-                            <p>کفش نایک مدل S-2000</p>
-                            <p>۲۰۰۰۰۰ تومان</p>
-                            <p>از سایز L تا XXL</p><img src="./images/ایکون سه تا دایره کنار هم.png" alt="گزینه های رنگ محصول">
+                        <div class="promo-box promo-box-mobile">
+                            <img class="promo-box-img promo-box-img3" src="./images/عکس کفش مدل نایک.png" alt="عکس کفش راحت نایک مدل S-2000 رنگ سبز لجنی">
+                            <div class="space-from-r space-from-r-d">
+                            <h3 class="dress-model">کفش نایک مدل S-2000</h3>
+                            <p class="dress-price">۲۰۰۰۰۰ تومان</p>
+                            <p class="dress-size">از سایز L تا XXL</p><img src="./images/ایکون سه تا دایره کنار هم.png" alt="دایره های رنگی برای انتخاب رنگ محصول">
                             </div>
                         </div>
                         <a class="img-inner" href="#"><img src="./images/pointingleft-img.png" alt="محصولات بعدی"></a>
@@ -221,42 +307,66 @@
             <!--gallery-sho-->
             <section class="gallery-sho">
                     <div class="gallery-item">
-                        <p class="  space-from-img">جدید ترین کفش های ورزشی </p>
-                        <a class=" product-link" href="#">
-                            <img src="./images/ایکون کنار مشاهده محصولات.png" alt="ایکون مشاهده محصولات">
-                            <span >مشاهده همه</span>
+                        <h2 class=" space-from-img new-shoe">جدید ترین کفش های ورزشی </h2>
+                        <a class=" product-link product-link1" href="#">
+                        <img  src="./images/ایکون کنار مشاهده محصولات.png" alt="ایکون دایره ای برای مشاهده محصولات">
+                        <span >مشاهده همه</span>
                         </a>
                     </div>
                     <div class="gallery-item1">
-                        <a href="#"><img src="./images/pointingright-img.png" alt="ایکون نمایش محصولات قبلی"></a>
+                        <a href="#" class="pointer"><img src="./images/pointingright-img.png" alt="ایکون نمایش محصولات قبلی"></a>
                         <div class="promo-box">
-                            <img class="promo-box-img"src="./images/عکس کفش1.png" alt="نایک مدل AO-14">
-                            <div  class="space-from-r">
-                            <p>نایک مدل AO-14</p>
-                            <p>۳۰۰,۰۰۰ تومان</p>
-                            <p>از سایز L تا XXL</p>
-                            <img src="./images/ایکون سه تا دایره کنار هم.png" alt="گزینه های رنگ محصول">
+                            <img class="promo-box-img sho-ask" src="./images/نایک مدلAo-14.png" alt="تصویر کفش نایک مدل AO-14 راحت برای بیاده روی">
+                            <!--for-mobile-->
+                           <img class="m-sho-ask" src="./images/عکس کفش برای موبایل یک.png" alt="تصویر کفش نایک مدل AO-14 راحت برای بیاده روی">
+                            <!--for-mobile-->
+                            <div  class=" space-from-r-1 space-from-r-d">
+                            <!--for-mobile-->
+                            <p class="dress-model1">نایک مدل AO-14</p>
+                            <!--for-mobile-->
+                            <h3 class="dress-model">نایک مدل AO-14</h3>
+                            <!--for-mobile-->
+                            <p class="dress-price1">۲۰۰۰۰۰ تومان</p>
+                             <!--for-mobile-->
+                            <p class="dress-price">۳۰۰,۰۰۰ تومان</p>
+                             <!--for-mobile-->
+                            <p class="dress-size1">از سایز ۳۶ تا ۴۳</p>
+                             <!--for-mobile-->
+                            <p class="dress-size">از سایز L تا XXL</p>
+                            <img src="./images/ایکون سه تا دایره کنار هم.png" alt="دایره های رنگی برای انتخاب رنگ محصول">
                             </div>
                         </div>
                         <div class="promo-box">
-                            <img class="promo-box-img"src="./images/عکس کفش دو.png" alt="کفش نایک 2024">
-                            <div class="space-from-r">
-                            <p>کفش نایک 2024</p>
-                            <p>۲۰۰۰۰۰ تومان</p>
-                            <p>از سایز L تا XXL</p>
-                            <img src="./images/ایکون سه تا دایره کنار هم.png" alt="گزینه های رنگ محصول">
+                            <img class="promo-box-img  sho-ask"src="./images/عکس کفش دو.png" alt="کفش نایک مدل 2024 رنگ سبز لجنی">
+                            <!--for-mobile-->
+                            <img class="m-sho-ask" src="./images/عکس کفش2  برای موبایل .png" alt="کفش نایک مدل 2024 رنگ سبز لجنی">
+                            <!--for-mobile-->
+                            <div class=" space-from-r-1  space-from-r-d">
+                            <h3 class="dress-model">کفش نایک 2024</h3>
+                            <!--for-mobile-->
+                            <p class="dress-model1">کفش نایک 2024</p>
+                            <!--for-mobile-->
+                            <p class="dress-price">۲۰۰۰۰۰ تومان</p>
+                            <!--for-mobile-->
+                            <p class="dress-price1">۲۰۰۰۰۰ تومان</p>
+                            <!--for-mobile-->
+                            <!--for-mobile-->
+                            <p class="dress-size1">از سایز ۳۶ تا ۴۳</p>
+                             <!--for-mobile-->
+                            <p class="dress-size">از سایز L تا XXL</p>
+                            <img src="./images/ایکون سه تا دایره کنار هم.png" alt="دایره های رنگی برای انتخاب رنگ محصول">
                             </div>
                         </div>
-                        <div class="promo-box"> 
-                           <img  class="promo-box-img" src="./images/عکس کفش3.png" alt="کفش نایک مدل S-2000 ">
-                           <div class="space-from-r">
-                           <p>کفش نایک مدل S-2000</p>
-                           <p>۲۰۰۰۰۰ تومان</p>
-                           <p>از سایز L تا XXL</p>
+                        <div class="promo-box shoe-intro promo-box-img3"> 
+                           <img  class="promo-box-img " src="./images/نایک مدل s-2000.png" alt="کفش نایک مدل S-2000رنگ ابی سفید">
+                           <div class="space-from-r-d">
+                           <h3 class="dress-model">کفش نایک مدل S-2000</h3>
+                           <p class="dress-price">۲۰۰۰۰۰ تومان</p>
+                           <p class="dress-size">از سایز L تا XXL</p>
                             <img src="./images/ایکون سه تا دایره کنار هم.png" alt="گزینه های رنگ محصول">
                            </div>
                         </div>
-                        <a  href="#"><img src="./images/pointingleft-img.png" alt="ایکون نمایش محصولات بعدی"></a>
+                        <a class="pointer" href="#"><img src="./images/pointingleft-img.png" alt="ایکون نمایش محصولات بعدی"></a>
                     </div>
             </section>
             <!--banner2-section-->
@@ -267,9 +377,9 @@
                         <p class="fitness-text">برای لذت بردن از مسیر</p>
                         <p class="fitness-text1">دوچرخه اسکیت و اسکوتر بگیر</p>
                         </div>
-                        <button class="botton-on-banner">
-                        <img src="./images/ایکون مشاهده محصولات.png" alt="ایکون مشاهده محصولات">
-                        <span>مشاهده همه محصولات</span>
+                        <button class="botton-on-banner2 botton-on-banner">
+                        <img src="./images/ایکون مشاهده محصولات.png" alt="ایکون دایره ای  مشاهده محصولات">
+                        <span class="text-botton">مشاهده همه محصولات</span>
                        </button>
                     </div>
                 </div>
@@ -277,70 +387,94 @@
             <!--img-text-section2-->
             <section class="img-text-section2">
                 <div class="img-box2">
-                         <p class="special-offer">تخفیفات ویژه</p>
-                         <a href="#" class="botton-on-box">
-                        <img src="./images/ایکون کنار مشاهده محصولات.png" alt="ایکون مشاهده محصولات">
+                        <p class="special-offer">تخفیفات ویژه</p>
+                        <a href="#" class="botton-on-box">
+                        <img src="./images/ایکون کنار مشاهده محصولات.png" alt="ایکون دایره ای مشاهده محصولات">
                         <span >مشاهده همه</span>
-                    </a>
+                        </a>
                     <div class="gallery2">
-                        <a href="#"><img src="./images/pointingright-img.png"></a>
+                        <a class="pointer"  href="#"><img src="./images/pointingright-img.png" alt="ایکون مشاهده محصولات قبلی"></a>
                         <div class="promo-box">
-                            <img class="promo-box-img"   src="./images/عکس اسکوتر.png" alt="اسکوتر مدل A-155">
-                            <div class="space-from-r">
-                                <p>اسکوتر مدل A-155</p>
-                                <p>۳۰۰,۰۰۰ تومان</p>
-                                <p>از سایز 10 تا 14</p>
+                            <img class="promo-box-img promo-box-img3"src="./images/عکس اسکوتر.png" alt="عکس اسکوتر برقی مدل A-155رنگ مشکی">
+                            <!--for-mobile-->
+                           <img class="m-sho-ask" src="./images/عکس اسکوتر برای موبایل.png" alt="عکس اسکوتر برقی مدل A-155رنگ مشکی">
+                           <!--for-mobile-->
+                            <div class="space-from-r-1 space-from-r-d">
+                                <h3 class="dress-model">اسکوتر مدل A-155</h3>
+                                <!--for-mobile-->
+                                <p class="dress-model1">اسکوتر مدل A-155</p>
+                                <!--for-mobile-->
+                                 <!--for-mobile-->
+                                <p class="dress-price1">۲۰۰۰۰۰ تومان</p>
+                                 <!--for-mobile-->
+                                <p class="dress-price">۳۰۰,۰۰۰ تومان</p>
+                                <!--for-mobile-->
+                                <p class="dress-size1">از سایز ۳۶ تا ۴۳</p>
+                                 <!--for-mobile-->
+                                <p class="dress-size">از سایز 10 تا 14</p>
                                 <img src="./images/ایکون سه تا دایره کنار هم.png" alt="گزینه های رنگ محصول">
                             </div>
                         </div>
-                        <div class="promo-box">
-                            <img class="promo-box-img"   src="./images/عکس دوچرخه.png" alt="دوچرخه مدل S-2000">
-                            <div class="space-from-r">
-                                <p>دوچرخه مدل S-2000</p>
-                                <p>۲۰۰۰۰۰ تومان</p>
-                                <p>از سایز 10 تا 14</p>
+                        <div class="promo-box promo-box2">
+                                <img class="promo-box-img promo-box-img3"src="./images/عکس دوچرخه.png" alt="عکس دوچرخه رنگ ابی مدل S-2000 برای کوهستان">
+                                <!--for-mobile-->
+                                <img class="m-sho-ask" src="./images/عکس دوچرخه برای موبایل.png" alt="عکس دوچرخه رنگ ابی مدل S-2000 برای کوهستان">
+                                <!--for-mobile-->
+                                <div class=" space-from-b-3 space-from-r-d">
+                                <!--for-mobile-->
+                                <div>
+                                <p class="dress-model1">دوچرخه مدل</p>
+                                <p class="dress-model1">S-2000</p>
+                                </div>
+                                <!--for-mobile-->
+                                <p class="dress-model">دوچرخه مدل S-2000</p>
+                                <p class="dress-price">۲۰۰۰۰۰ تومان</p>
+                                <!--for-mobile-->
+                                <p class="dress-price1">۲۰۰۰۰۰ تومان</p>
+                                <p class="dress-size1">از سایز ۳۶ تا ۴۳</p>
+                                <!--for-mobile-->
+                                <p class="dress-size">از سایز 10 تا 14</p>
+                                <img src="./images/ایکون سه تا دایره کنار هم.png" alt="ایکون گزینه های رنگ محصول">
+                               </div>
+                        </div>
+                        <div class="promo-box promo-box1 promo-box-img3">
+                            <img class="promo-box-img" src="./images/عکس دوچرخه یک.png" alt="عکس دوچرخه رنگ مشکی مدل AO-14">
+                            <div class="space-from-r-d">
+                                <h3 class="dress-model">دوچرخه مدل AO-14</h3>
+                                <p class="dress-price">۲۰۰۰۰۰ تومان</p>
+                                <p class="dress-size">از سایز 10 تا 14</p>
                                 <img src="./images/ایکون سه تا دایره کنار هم.png" alt="ایکون گزینه های رنگ محصول">
                             </div>
                         </div>
-                        <div class="promo-box">
-                            <img class="promo-box-img"   src="./images/عکس دوچرخه یک.png" alt="دوچرخه مدل AO-14">
-                            <div class="space-from-r">
-                                <p>دوچرخه مدل AO-14</p>
-                                <p>۲۰۰۰۰۰ تومان</p>
-                                <p>از سایز 10 تا 14</p>
-                                <img src="./images/ایکون سه تا دایره کنار هم.png" alt="ایکون گزینه های رنگ محصول">
-                            </div>
-                        </div>
-                           <a  href="#"><img src="./images/pointingleft-img.png" alt="ایکون مشاهده محصولات بعدی"></a>
-                    </div>
+                        <a class="pointer"href="#"><img src="./images/pointingleft-img.png" alt="ایکون مشاهده محصولات بعدی"></a>
+                </div>
             </section>
             <!--highlight-section-->
-            <section class="highlight-section">
-                 <div class="product-img">
-                   <a href="#" class="link-item"> 
-                    <img class="img-size" src="./images/عکس لباس4.png" alt="جدیدترین تخفیفات برند بوما">
+            <section class="highlight-section highlight-section1">
+                <div class="product-img">
+                    <a href="#" class="link-item"> 
+                    <img class="img-size" src="./images/عکس لباس4.png" alt="عکس لباس ست زنانه رنگ صورتی برند پوما با 50 درصد تخفیف">
                     <span class="promo-discount">جدید ترین تخفیفات فصل برند پوما</span>
                     <br>
                     <span class="pos-absolute"> <span class="orange-word"> ۵۰ ٪</span> تخفیف روی تمام محصولات </span>
-                  </a>
+                    </a>
                 </div>
                 <div class="product-img">
-                   <a href="#">
                     <a href="#" class="link-item"> 
-                    <img class="img-size" src="./images/عکس لباس5.png" alt="تخفیفات برند نایک">
+                    <img class="img-size" src="./images/عکس لباس5.png" alt="عکس ست لباس زنانه رنگ سفید برند نایک با 50 درصد تخفیف">
                     <span class="promo-discount">جدید ترین تخفیفات فصل برند نایک</span>
                     <br>
                     <span class="pos-absolute" ><span class="orange-word"> ۵۰ ٪</span> تخفیف روی تمام محصولات </span>
-                  </a>
+                    </a>
                 </div>
                 <div class="highlight-item">
                     <div>
-                        <p class="lastest-products">پر فروش ترین محصولات</p>
-                        <p class="free-delivery">جدید ترین محصولات با ارسال رایگان تهیه </p>
-                        <p class="free-delivery">کنید و در سریع ترین زمان درب منزل تحویلد <p>  
-                        <p class="free-delivery">بگیرید</p>
+                        <p class="lastest-products top-products">پر فروش ترین محصولات</p>
+                        <p class="free-delivery"><br>پرفروش ترین محصولات با ارسال رایگان تهیه  
+                        کنید و در سریع ترین زمان درب منزل تحویل<br> بگیرید.
+                        </p>
                         <button class="botton">
-                        <img src="./images/ایکون مشاهده محصولات.png" alt="ایکون مشاهده محصولات">
+                        <img src="./images/ایکون مشاهده محصولات.png" alt="ایکون دایره ای مشاهده محصولات">
                         <span>مشاهده همه محصولات</span>
                         </button>
                     </div>
@@ -350,37 +484,43 @@
             <section class="banner3-section">
                     <div class="banner3-content">
                         <div class="text-on-banner3">
-                             <p>بزودی کامل ترین مجموعه از</p>
-                             <p>لوازم کمب در فیت لند</p>
-                             <p class="travel-title">از سفر لذت ببر</p>
+                             <p class="space-m-t">بزودی کامل ترین مجموعه از</p>
+                             <p class="space-m-t">لوازم کمپ در فیت لند</p>
+                             <p class="travel-title space-m-t">از سفر لذت ببر</p>
                         <div>
                     </div>
             </section>
             <!--section-text-->
             <section class="section-text">
-                <p class="sports-news-lastest">جدیدترین ها در اخبار ورزش</p>
+                <h2 class="sports-news-lastest">جدیدترین ها در اخبار ورزش</h2>
             </section>
             <!--player-news-section-->
             <section  class="player-news-section">
                 <div class="player-card">
-                    <img class=" player-img" src="./images/عکس فوتبالیست.png" alt="تصویر فوتبالیست مرد">
+                    <img class=" player-img" src="./images/عکس فوتبالیست.png" alt="تصویر فوتبالیست مرد در حال تمرین با توب">
+                    <!--for-mobile-->
+                    <img class="player-img-m"  src="./images/عکس فوتبالیست مرد برای موبایل.png" alt="تصویر فوتبالیست مرد ">
+                    <!--for-mobile-->
                     <div class="player-item">
                     <p class="player-news ">افزایش دریافتی فوتبالیست ها و معافیت از سربازی </p>
-                    <p class="news-text ">خبرها حاکی از آن است که رییس فدراسیون فوتبال اعلام کرد در فصل جاری قرار داد هر بازیکن فوتبال 50 درصد افزایش پیدا میکند همچنین وی گفت...</p>
+                    <p class="news-text ">خبرها حاکی از آن است که رییس فدراسیون فوتبال اعلام کرد در فصل جاری قرار داد<br> هر بازیکن فوتبال 50 درصد افزایش پیدا میکند همچنین وی گفت...</p>
+                    <!--for-mobile-->
+                    <p class="news-text-m">خبرها حاکی از آن است که رییس فدراسیون فوتبال اعلام کرد در فصل <br>جاری قرار داد هر بازیکن فوتبال 50 درصد افزایش پیدا میکند همچنین وی <br>گفت...</p>
+                    <!--for-mobile-->
                     <button   class="news-btn ">
-                        <img src="./images/ایکون مشاهده محصولات.png" alt="ایکون مشاهده محصولات">
-                        <span>مشاهده خبر</span>
+                    <img src="./images/ایکون مشاهده محصولات.png" alt="ایکون دایره ای  مشاهده محصولات">
+                    <span>مشاهده خبر</span>
                     </button>
                     </div>
                 </div>
-                <div class="player-card">
-                    <img class="player-img "src="./images/عکس فوتبالیست 2.png" alt="عکس فوتبالیست خانم">
+                <div class="player-card player-card-mobile">
+                    <img class="player-img "src="./images/عکس فوتبالیست 2.png" alt="عکس فوتبالیست خانم در حال بازی در زمین فوتبال">
                     <div class="player-item">
                     <p class="player-news">شکست استرالیا در گام نخست جام جهانی فوتبال زنان!</p>
-                    <p class="news-text">تیم‌ها در روز اول مسابقات جام جهانی فوتبال زنان در شهر مادرید اسپانیا با یکدیگر به رقابت پرداختند.</p>
+                    <p class="news-text">تیم‌ها در روز اول مسابقات جام جهانی فوتبال زنان در شهر مادرید اسپانیا با یکدیگر<br> به رقابت پرداختند.</p>
                     <button  class="news-btn">
-                        <img src="./images/ایکون مشاهده محصولات.png" alt="ایکون مشاهده محصولات">
-                        <span>مشاهده خبر</span>
+                    <img src="./images/ایکون مشاهده محصولات.png" alt="ایکون  دایره ای مشاهده محصولات">
+                    <span>مشاهده خبر</span>
                     </button>
                     </div>
                 </div>
@@ -388,19 +528,45 @@
             <!--ifo-boxes-->
             <section class="ifo-boxes">
                 <div class="ifo-box">
-                    <img src="./images/car-icon.png" alt="ایکون ارسال سریع" >
-                    <p>ارسال سریع</p>
+                    <img src="./images/car-icon.png" alt="ایکون ماشین برای  ارسال سریع سفارشات" >
+                    <p class="ifo-text-d" >ارسال سریع</p>
                 </div>
                 <div class="ifo-box1">
-                    <img class="ifo-icon"  src="./images/installment-payment-icon.png" alt="تیکون برداخت قسطی">
-                    <p >پرداخت قسطی</p>
+                    <img class="ifo-icon"  src="./images/installment-payment-icon.png" alt="ایکون اقساط برای برداخت قسطی">
+                    <p class="ifo-text-d">پرداخت قسطی</p>
                 </div>
                 <div class="ifo-box">
-                    <img src="./images/car-icon.png" alt="ایکون برداخت درب منزل">
-                    <p>پرداخت درب منزل</p>
+                    <img  src="./images/home-icon.png" alt="ایکون خانه برای  برداخت درب منزل">
+                    <p class="ifo-text-d">پرداخت درب منزل</p>
                 </div>
                 <div class="info-text">
                     <p>با بیش از ده سال سابقه فروش لوازم ورزشی و لباس های ورزشی</p>
+                </div>
+            </section>
+            <section class="ifo-boxes-m">
+            <div class="ifo-box-m">
+                <div class="ifo-box">
+                   <!--for-mobile-->
+                   <img class="ifo-icon-m"  src="./images/ایکون برای موبایل 1.png" alt="ایکون ماشین برای  ارسال سریع سفارشات">
+                   <span class="ifo-text-m">ارسال<br>سریع</span>
+                   <!--for-mobile-->
+                </div>
+                <div class="ifo-box1">
+                  <!--for-mobile-->
+                  <img class="ifo-icon-m"  src="./images/ایکون برای موبایل دو.png" alt="ایکون اقساط برای برداخت قسطی">
+                  <span class="ifo-text-m">پرداخت<br>قسطی</span>
+                  <!--for-mobile-->
+                </div>
+                <div class="ifo-box">
+                  <!--for-mobile-->
+                  <img class="ifo-icon-m"   src="./images/ایکون برای موبایل سه.png" alt="ایکون خانه برای  برداخت درب منزل">
+                  <span class="ifo-text-m">پرداخت<br>درب منزل</span>
+                  <!--for-mobile-->
+                </div>
+            </div>
+                <div class="ifo-text-m-1">
+                    <p>با بیش از ده سال سابقه فروش لوازم ورزشی و</p>
+                    <p>لباس های ورزشی</p>
                 </div>
             </section>
         </main>
@@ -446,36 +612,121 @@
             </div>
             <div class="action-box">
                 <p class="footer-text1">برای دریافت تخفیف های بیشتر ما را دنبال کنید!</p>
-                <img  class="icon-list"  src="./images/footer-icons.png" alt="عکس ایکون ها">
+                <img  class="icon-list"  src="./images/footer-icons.png" alt=" ایکون شبکه های اجتماعی واتس اب اینستا و یوتیوب وتلگرام">
                 <p class="footer-text2">خبرنامه فیت‌لند</p>
-                <img class="input-icon"   src="./images/footer-icon.png" alt="">
+                <img class="input-icon"   src="./images/footer-icon.png" alt="ایکون ایمیل برای عضویت درخبرنامه">
                 <input   class="email-input" type="email" name="email" id="email" placeholder="ایمیل خود را وارد کنید...">
                 <label for="email"></label>
                 <button class="btn-action" type="submit">
-                    <span class="list-item1">ثبت</span>
+                <span class="list-item1">ثبت</span>
                 </button>
             </div>
         </div>
         <div class="footer-info">
             <div class="footer-info-inner">
                 <p class="brand-text">فروشگاه اینترنتی فیت‌لند</p>
-                <p>فروشگاه لوازم ورزشی فیت‌لند در سال 1403 کار خود را به صورت حرفه ای آغاز کرد و با هدف ارائه جدیدترین محصولات ورزشی از قبیل لوازم فوتبال، فوتسال، والیبال، بسکتبال، تنیس و... همچنین پوشاک ورزشی و تجهیزات سفر، از برند های معتبر دنیا در محیطی کاربرپسند، قابل اطمینان و با مجربترین مشاوران و کارشناسان ورزشی فعالیت می کند. فروشگاه فیت‌لند دارای نماد اعتماد از وزارت صنعت معدن و تجارت می باشد و تمامی محصولات خود را با 7 روز ضمانت بازگشت همراه با گارانتی اصالت و سلامت فیزیکی، با سریع ترین روش های ارسال به سراسر ایران در اختیار مشتریان خود قرار می دهد.</p>
+                <p>فروشگاه ورزشی بل فیت‌لند  در سال 1403 کار خود را به صورت حرفه ای آغاز کرد و با هدف ارائه جدیدترین محصولات ورزشی از قبیل لوازم <br>فوتبال، فوتسال، والیبال، بسکتبال، تنیس و... همچنین پوشاک ورزشی و تجهیزات سفر، از برند های معتبر دنیا در محیطی کاربرپسند، قابل <br>اطمینان و با مجربترین مشاوران و کارشناسان ورزشی فعالیت می کند. فروشگاه فیت‌لند دارای نماد اعتماد از وزارت صنعت معدن و تجارت <br>می باشد و تمامی محصولات خود را با 7 روز ضمانت بازگشت همراه با گارانتی اصالت و سلامت فیزیکی، با سریع ترین روش های ارسال به<br> سراسر ایران در اختیار مشتریان خود قرار می دهد.</p>
             </div>
             <div class="media-wrapper">
-                <img src="./images/footer-imgs.png" alt="عکس تصاویر ">
+                <img src="./images/footer-imgs.png" alt="نمادهای اعتمادالکترونیکی و اتحادیه کشوری کسب و کارو مجازی و گارانتی بازگشت">
                 <p class="media-title">یک هفته ضمانت بازگشت ✍</p>
             </div>
         </div>
         <div class="media-box">
             <div class="media-item ">
-                <img src="./images/footer-icon2.png" alt="عکس ایکون ">
+                <img src="./images/footer-icon2.png" alt="ایکون برای نشان دادن حقوق محفوظ">
                 <span>تمامی حقوق مادی و معنوی این وب‌سایت برای مجموعه فیت‌لند محفوظ می‌باشد.</span>
             </div>
             <div class="media-item media-item1">
-                <img src="./images/footer-icon3.png" alt="عکس ایکون">
+                <img src="./images/footer-icon3.png" alt="ایکون مربوط به طراحی سایت توسظ گروه طراحی رابط کاربری">
                 <span>طراحی شده توسط گروه 8 دوره طراحی رابط کاربری احسان عزتی</span>
             </div>
         </div>
     </footer>
+    <!--for-mobile-->
+    <footer class="footer-mobile">
+        <div class="input-wrapper">
+            <p class="footer-text1">برای دریافت تخفیف های بیشتر ما را دنبال کنید!</p>
+            <img  class="icon-list"  src="./images/footer-icons.png" alt="ایکون شبکه های اجتماعی واتس اب اینستا و یوتیوب وتلگرام">
+            <p class="footer-text2">خبرنامه فیت‌لند</p>
+            <img class="input-icon"   src="./images/footer-icon.png" alt="ایکون ایمیل برای عضویت درخبرنامه">
+            <input   class="email-input" type="email" name="email" id="email" placeholder="ایمیل خود را وارد کنید...">
+            <label for="email"></label>
+            <button class="btn-action" type="submit">
+            <span class="list-item1">ثبت</span>
+            </button>
+        </div>
+        <div class="details-container">
+        <details>
+            <summary class="accordion-summary">
+                <span class="summary-text">راهنمای خرید</span> 
+                <img class="summary-icon"src="./images/ایکون برای سامری در موبایل.png" alt="ایکون سامری">
+                <hr class="custom-hr">
+            </summary>
+            <p class="red-color">برای خرید از سایت، محصول مورد نظر را انتخاب کرده و پس از افزودن به سبد خرید،
+             اطلاعات ارسال را تکمیل کنید. سپس از طریق درگاه پرداخت امن، سفارش خود را نهایی نمایید
+            </p>
+        </details>
+        <details>
+            <summary class="accordion-summary">
+                <span class="summary-text">محبوب‌ترین‌ها</span>
+                <img class="summary-icon"   src="./images/ایکون برای سامری در موبایل.png" alt="ایکون سامری">
+                <hr class="custom-hr">
+            </summary>
+            <p class="red-color">محصولات محبوب بر اساس بیشترین فروش و رضایت کاربران انتخاب شده‌اند
+               و به‌صورت مرتب به‌روزرسانی می‌شوند.
+            </p>
+        </details>
+        <details>
+            <summary class="accordion-summary">
+                <span class="summary-text">اطلاعات تماس</span> 
+                <img class="summary-icon" src="./images/ایکون برای سامری در موبایل.png" alt="ایکون سامری">
+                <hr class="custom-hr">
+            </summary>
+            <p class="red-color">برای ارتباط با ما از طریق تلفن یا ایمیل اقدام نمایید.</p>
+        </details>
+        <details>
+            <summary class="accordion-summary">
+               <span class="summary-text">خدمات مشتریان</span> 
+               <img class="summary-icon" src="./images/ایکون برای سامری در موبایل.png" alt="ایکون سامری">
+               <hr class="custom-hr">
+            </summary>
+            <p class="red-color">تیم خدمات مشتریان آماده پاسخ‌گویی به سؤالات، پیگیری سفارش‌ها
+               و رسیدگی به درخواست‌های کاربران در سریع‌ترین زمان ممکن است.
+            </p>
+        </details>
+        </div>
+        <div class="fitland-info">
+            <p class="brand-text">فروشگاه اینترنتی فیت‌لند</p> 
+            <p class="about-fitland">فروشگاه لوازم ورزشی فیت‌لند در سال 1403 کار خود را به صورت حرفه ای آغاز کرد و با هدف ارائه جدیدترین محصولات ورزشی از </p>
+            <p class="about-fitland about-fitland1">وازم فوتبال، فوتسال، والیبال، بسکتبال، تنیس و... همچنین پوشاک</p>
+            <details>
+            <summary class="about-fitland2">مشاهده بیشتر...</summary>
+            <p class="red-color"> لوازم فوتبال، فوتسال، والیبال، بسکتبال، تنیس و... همچنین پوشاک ورزشی و تجهیزات سفر، از برند های معتبر دنیا در محیطی کاربرپسند، قابل اطمینان و با مجربترین مشاوران و کارشناسان ورزشی فعالیت می کند. فروشگاه فیت‌لند دارای نماد اعتماد از وزارت صنعت معدن و تجارت می باشد و تمامی محصولات خود را با 7 روز ضمانت بازگشت همراه با گارانتی اصالت و سلامت فیزیکی، با سریع ترین روش های ارسال به سراسر ایران در اختیار مشتریان خود قرار می دهد.</p>
+            </details>
+        </div>
+        <div class="media-wrapper">
+            <img src="./images/footer-imgs.png" alt="نمادهای اعتمادالکترونیکی و اتحادیه کشوری کسب و کارو مجازی و گارانتی بازگشت">
+            <p class="media-title">یک هفته ضمانت بازگشت ✍</p>
+        </div>
+        <hr class="hr-line">
+        <div class="footer-branding">
+            <div class="media-item media-item2">
+                <img src="./images/footer-icon2.png" alt="ایکون برای نشان دادن حقوق محفوظ">
+                <p>تمامی حقوق مادی و معنوی این وب‌سایت برای مجموعه فیت‌لند محفوظ</p>
+            </div>
+            <div class="media-item media-item4" >
+                <p>می باشد</p>
+            </div>
+            <div class="media-item media-item3">
+                <img src="./images/footer-icon3.png" alt="ایکون مربوط به طراحی سایت توسظ گروه طراحی رابط کاربری">
+                <span>طراحی شده توسط گروه 8 دوره طراحی رابط کاربری احسان عزتی</span>
+            </div>
+        </div>
+        <div class="img-wrapper">
+           <img src="./images/انتهای فوتر در موبایل.png" alt="عکس انتهای فوتر">
+        </div>
+    </footer>
+    <!--for-mobile-->
 </body>
 </html>
